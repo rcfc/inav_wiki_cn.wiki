@@ -22,7 +22,7 @@ INAV支持很多不昂贵的飞控硬件，例如：NAZA32、CC3D都能支持基
 
 - [固定翼使用向导](https://github.com/iNavFlight/inav/wiki/Fixed-wing-guide)
 
-- 许多不同的飞控硬件已被支持，详情见[支持的硬件](Supported-boards)。
+- 许多不同的飞控硬件已被支持，详情见[支持的硬件](https://github.com/iNavFlight/inav/wiki/Supported-boards)。
 
 
 你可以在google chrome商店**免费**下载INAV调参程序。[点击这里](https://chrome.google.com/webstore/detail/inav-configurator/fmaidjmgkdkpafmbnmigkpdnpdhopgel)
