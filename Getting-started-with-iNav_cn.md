@@ -50,20 +50,15 @@ iNav默认的配置是使用uBlox作为GPS的协议。你不再需要用u-center
 1. GPS还未3D定位。定位数量由`Nav_extra_arming_safety`
 2. 在解锁之前，打开了导航模式了。
 * iNav比起CleanFlight还有一些GPS模式，名字有点差异。阅读[这里](https://github.com/iNavFlight/inav/wiki/Navigation-modes) 
-* 如果你的多轴飞行器，上下跳跃不稳定。意味着 
+* 如果你的多轴飞行器，飞行起来有刷锅的感觉，意味着飞控有意在空中保持一个位置。但是飞行器的绕着目标点转圈，越转越大。引起这个问题可能是飞控的电子罗盘没有正确校准，或是电子罗盘太靠近电源线或是蜂鸣器。
+如果你用的是板载的电子罗盘，让飞控尽量远离容易引起电磁干扰的地方。例如：在穿越机上把飞控放在表层板或者倒置在表层板上。
+* GPS经过正确设置，并且在上位机上GPS图标显示为绿色。这种情况下GPS无法3D定位，可能是无线电干扰引起的。例如：1.2G图传发射机。可以把GPS放置在GPS杆子顶端（例如APM的GPS安装杆），亦或是把GPS用铝箔/铜箔包裹（GPS的天线不能被包裹上），来解决这个问题。
+* 为了减少气压计温度的漂移问题，飞控在解锁的时候初始化高度为0米。（在解锁之前可能显示为10米）。（连上iNav上位机软件，并抬高飞控你会发现高度显示增加，一旦解锁高度会被归零）。
 
+** 如果你遇到其他问题，查阅以下链接： **
 
+1. 根据你的问题，仔细查阅Wiki。可以使用搜索功能。
+1. 阅读RCG的帖子。 [rcgroups Cleanflight iNav thread](http://www.rcgroups.com/forums/showthread.php?t=2495732). 阅读最近的5页，看看别人有没有遇到类似的问题，也可以使用帖子的搜索功能。
+1. 阐述你的问题：用命令行dump导出所有飞控参数，如果用了黑盒子功能，导出日志。提出你是怎么测试的，或者是iNav/Cleanflight 之前版本正常，最新版本异常的这种问题。
+1. 关于[提问的模板](http://www.rcgroups.com/forums/showpost.php?p=35637535&postcount=7930)
 
-* If your copter is toilet-bowling, which means, in the beginning it holds its position and then starts to make bigger and bigger circles, you probably have your magnetometer not calibrated correctly or it’s seeing the magnetic field of you power lines or the beeper.  
-If you are using your FC onboard mag, try to place the the FC as far away as possible from the magnetic interference causing parts e.g. mounting it on/under the top plate on small racers.
-
-* No GPS lock after setting it up and the GPS icon lights up green are often due to electric noise from flight controller or other equipment such as 1.2ghz video TX. Try getting the GPS on a mast and also you can shield using alufoil or copper foil.
-
-* Barometer is held at 0 meter until first arm, this is to ensure that it starts at 0 meter instead of 10 meters because of temperatur drift. ( This is why raising your flightcontroller while connected to configurator it shows increasing altitude but then is dragged to 0 meter )
-
-**Checklist if you're having issue with something:**
-
-1. Try and look through the wiki regarding the issue you have. You can also search the Wiki.
-1. Read the first post [rcgroups Cleanflight iNav thread](http://www.rcgroups.com/forums/showthread.php?t=2495732). Also read the last 5 pages in the thread to see if someone else has already mentioned it. Also try and search in the thread.
-1. Explain your issue, include CLI dump and blackbox log if you have a logger. Mention what you have tried, and also if it's working as intended in stock Cleanflight / Earlier versions of iNav
-1. [Template for asking for help](http://www.rcgroups.com/forums/showpost.php?p=35637535&postcount=7930)
